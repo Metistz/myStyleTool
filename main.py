@@ -37,6 +37,7 @@ class MyStyleToolDialog(QtWidgets.QDialog):
 		self.mainLayout.addLayout(self.nameLayout)
 		self.nameLabel = QtWidgets.QLabel('Name :')
 		self.nameLineEdit = QtWidgets.QLineEdit()
+
 		self.nameLayout.addWidget(self.nameLabel)
 		self.nameLayout.addWidget(self.nameLineEdit)
 
